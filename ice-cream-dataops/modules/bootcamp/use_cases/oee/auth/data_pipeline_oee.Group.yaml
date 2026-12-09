@@ -1,27 +1,27 @@
 name: data_pipeline_oee
-sourceId: "{{ data_pipeline_oee_source_id }}"
+sourceId: {{ data_pipeline_oee_source_id }}
 
 capabilities:
   - datasetsAcl:
       actions: [READ]
       scope:
         idScope:
-          ids: ["{{ icapi_ds_external_id }}"]
+          ids: [{{ icapi_ds_external_id }}]
   - extractionPipelinesAcl:
       actions: [READ]
       scope:
         datasetScope:
-          ids: ["{{ icapi_ds_external_id }}"]
+          ids: [{{ icapi_ds_external_id }}]
   - extractionRunsAcl:
       actions: [READ, WRITE]
       scope:
         datasetScope:
-          ids: ["{{ icapi_ds_external_id }}"]
+          ids: [{{ icapi_ds_external_id }}]
   - filesAcl:
       actions: [READ, WRITE]
       scope:
         datasetScope:
-          ids: ["{{ icapi_ds_external_id }}"]
+          ids: [ {{ icapi_ds_external_id }}]
   - functionsAcl:
       actions: [READ, WRITE]
       scope:

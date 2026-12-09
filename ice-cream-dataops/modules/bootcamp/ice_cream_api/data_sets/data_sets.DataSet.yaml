@@ -1,4 +1,4 @@
-- externalId: "{{ icapi_ds_external_id }}"
+- externalId: {{ icapi_ds_external_id }}
   name: asset:Ice Cream Factory Source Data
   description: This dataset contains asset data for the Hamburg location.
   writeProtected: false
